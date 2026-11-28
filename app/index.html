@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealCheck — Black Friday 2026, every deal checked</title>
+<meta name="description" content="36 real Black Friday deals at Amazon, Best Buy and Walmart. Every price checked 28 Nov 2026, with a verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="9" fill="#f5b301"/><path d="M11 20.5l6 6L29 14" stroke="#0d1526" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1>DealCheck</h1>
+        <p class="tagline">Black Friday 2026 — every deal checked by hand</p>
+      </div>
+    </div>
+    <p class="masthead-note">No inflated “was” prices, no guesswork. Each deal shows its sale price, its usual price, the discount, the store link, and when and where its price was read.</p>
+  </div>
+</header>
+
+<section class="stats wrap" aria-label="Sale at a glance">
+  <div class="stat"><span class="stat-num" id="stat-deals">–</span><span class="stat-label">deals checked</span></div>
+  <div class="stat"><span class="stat-num" id="stat-stores">–</span><span class="stat-label">stores</span></div>
+  <div class="stat"><span class="stat-num" id="stat-save">–</span><span class="stat-label">total savings</span></div>
+  <div class="stat"><span class="stat-num" id="stat-lows">–</span><span class="stat-label">new lows</span></div>
+  <div class="stat"><span class="stat-num" id="stat-checked">–</span><span class="stat-label">prices checked</span></div>
+</section>
+
+<section class="controls wrap" aria-label="Find a deal">
+  <div class="controls-row">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search deals — try “lego”, “watch” or “tv”…" autocomplete="off">
+    </label>
+    <label class="select-box">Store
+      <select id="store-select"></select>
+    </label>
+    <label class="select-box">Discount
+      <select id="off-select">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="select-box">Sort by
+      <select id="sort-select">
+        <option value="pct">Biggest % off</option>
+        <option value="save">Biggest $ saving</option>
+        <option value="verdict">Best verdict</option>
+        <option value="price">Lowest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+    <button id="clear-filters" type="button" class="btn-clear">Clear filters</button>
+  </div>
+  <div id="category-pills" class="pills" role="group" aria-label="Category"></div>
+  <p id="result-line" class="result-line" aria-live="polite"></p>
+</section>
+
+<main class="wrap">
+  <div id="view"></div>
+</main>
+
+<section class="explainer wrap">
+  <h2>Is it really a deal?</h2>
+  <ul class="legend">
+    <li><span class="badge badge-new-low">NEW LOW</span> A source says this is the lowest price ever found for it.</li>
+    <li><span class="badge badge-strong">STRONG</span> A deep cut — usually half price, or a very large saving.</li>
+    <li><span class="badge badge-good">GOOD</span> A solid, real discount worth acting on.</li>
+    <li><span class="badge badge-routine">ROUTINE</span> A real discount, but a small one — the deal is the product, not the price.</li>
+  </ul>
+  <h2>How we checked</h2>
+  <p>Every price on this page was read on 28 November 2026 from the store itself or from a deals source that names the store. Each deal lists its source, and its detail page shows the price math. Sale prices can change or sell out — check the store page before you buy.</p>
+  <h3>Sources</h3>
+  <ul id="source-list" class="sources"></ul>
+</section>
+
+<footer class="wrap footer">
+  <p>DealCheck — an independent deal finder. Not affiliated with Amazon, Best Buy or Walmart. Store names and product names belong to their owners; links go to the store’s own product page.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
